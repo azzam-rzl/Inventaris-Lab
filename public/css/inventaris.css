@@ -1,0 +1,306 @@
+:root {
+    --app-bg: #f2f5fa;
+    --app-ink: #1c2a42;
+    --app-navy: #12223b;
+    --app-line: #dce4ef;
+    --app-blue: #2459cd;
+    --app-blue-dark: #1a45a5;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--app-bg);
+    color: var(--app-ink);
+}
+
+.app-skip-link {
+    position: fixed;
+    top: .75rem;
+    left: .75rem;
+    z-index: 2;
+    padding: .5rem .75rem;
+    border-radius: .375rem;
+    background: white;
+}
+
+.app-shell {
+    display: grid;
+    grid-template-columns: 15.5rem minmax(0, 1fr);
+    min-height: 100vh;
+}
+
+.app-sidebar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
+    gap: 2rem;
+    padding: 1.5rem 1rem;
+    background: var(--app-navy);
+    color: white;
+}
+
+.app-brand {
+    display: flex;
+    align-items: center;
+    gap: .625rem;
+    padding: 0 .375rem;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    line-height: 1.25;
+}
+
+.app-brand-mark {
+    display: inline-grid;
+    flex: 0 0 auto;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: .625rem;
+    background: #dce9ff;
+    color: #153d89;
+    font-size: .875rem;
+    font-weight: 800;
+}
+
+.app-brand-caption {
+    display: block;
+    margin-top: .1875rem;
+    color: #c1d1ea;
+    font-size: .75rem;
+    font-weight: 400;
+}
+
+.app-nav {
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+}
+
+.app-nav-link {
+    display: block;
+    padding: .625rem .75rem;
+    border-radius: .5rem;
+    color: #dbe5f7;
+    font-size: .9375rem;
+    text-decoration: none;
+}
+
+.app-nav-link:hover,
+.app-nav-link:focus-visible {
+    background: #233858;
+    color: white;
+}
+
+.app-nav-link.is-current {
+    background: #2a4370;
+    color: white;
+    font-weight: 650;
+}
+
+.app-account {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .625rem;
+    margin-top: auto;
+    padding: 1rem .25rem 0;
+    border-top: 1px solid #3b4d6b;
+}
+
+.app-account-name {
+    max-width: 9rem;
+    overflow-wrap: anywhere;
+    font-size: .875rem;
+}
+
+.app-main {
+    min-width: 0;
+    width: 100%;
+    max-width: 90rem;
+    margin-inline: auto;
+    padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+.app-page-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.app-heading {
+    margin: 0;
+    font-size: clamp(1.45rem, 2.75vw, 2rem);
+    font-weight: 750;
+    letter-spacing: -.025em;
+}
+
+.app-count {
+    margin-top: .25rem;
+    font-size: .875rem;
+}
+
+.app-panel,
+.app-auth-card {
+    background: white;
+    border: 1px solid var(--app-line);
+    border-radius: .875rem;
+    box-shadow: 0 .125rem .5rem rgb(20 38 66 / 5%);
+}
+
+.app-table-scroll {
+    border-radius: .875rem;
+}
+
+.app-table-scroll:focus-visible {
+    outline: .125rem solid var(--app-blue);
+    outline-offset: .125rem;
+}
+
+.app-table > :not(caption) > * > * {
+    padding: .8rem .875rem;
+    border-color: var(--app-line);
+}
+
+.app-table thead th {
+    background: #e9f0fb;
+    color: #314364;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.app-table td {
+    max-width: 18rem;
+    overflow-wrap: anywhere;
+}
+
+.app-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.app-actions {
+    display: flex;
+    align-items: center;
+    gap: .375rem;
+}
+
+.app-condition {
+    display: inline-block;
+    padding: .25rem .5rem;
+    border-radius: .375rem;
+    font-size: .8125rem;
+    font-weight: 650;
+    line-height: 1.25;
+    white-space: nowrap;
+}
+
+.app-condition-good {
+    background: #e0f5e9;
+    color: #175534;
+}
+
+.app-condition-repair {
+    background: #fff1d7;
+    color: #6c4201;
+}
+
+.app-condition-broken {
+    background: #ffe8e8;
+    color: #872326;
+}
+
+.app-pagination {
+    padding: .875rem;
+    border-top: 1px solid var(--app-line);
+}
+
+.app-edit-form {
+    max-width: 42rem;
+    padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.form-label {
+    font-weight: 650;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--app-blue);
+    --bs-btn-border-color: var(--app-blue);
+    --bs-btn-hover-bg: var(--app-blue-dark);
+    --bs-btn-hover-border-color: var(--app-blue-dark);
+    --bs-btn-active-bg: var(--app-blue-dark);
+    --bs-btn-active-border-color: var(--app-blue-dark);
+}
+
+.app-auth {
+    display: grid;
+    min-height: 100vh;
+    min-height: 100dvh;
+    place-items: center;
+    padding: 1rem;
+    background: radial-gradient(ellipse at 50% 10%, #dce9ff, var(--app-bg) 65%);
+}
+
+.app-auth-card {
+    width: min(100%, 28rem);
+    padding: clamp(1.25rem, 4vw, 2.125rem);
+}
+
+.app-auth-card .app-heading {
+    margin: .875rem 0 .5rem;
+    font-size: clamp(1.35rem, 4vw, 1.75rem);
+}
+
+@media (max-width: 767.98px) {
+    .app-shell {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto 1fr;
+    }
+
+    .app-sidebar {
+        position: static;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: .75rem .5rem;
+        height: auto;
+        padding: .75rem 1rem;
+    }
+
+    .app-brand {
+        padding: 0;
+    }
+
+    .app-nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .app-nav-link {
+        padding: .5rem .625rem;
+    }
+
+    .app-account {
+        grid-column: 2;
+        grid-row: 1;
+        align-self: center;
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+}
+
+@media (max-width: 430px) {
+    .app-account-name {
+        display: none;
+    }
+}
